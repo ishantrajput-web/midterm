@@ -88,8 +88,8 @@ retailmind-agent/
 
 ### Step 1 — Clone the Repository
 ```bash
-git clone https://github.com/ishantrajput-web/midterm.git
-cd midterm/retailmind-agent
+git clone https://github.com/ishantrajput-ai/RetailMind_IshantRajput.git
+cd RetailMind_IshantRajput/retailmind-agent
 ```
 
 ### Step 2 — Create a Virtual Environment
